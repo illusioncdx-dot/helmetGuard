@@ -1,8 +1,8 @@
-# HelmetGuard 2.0 — React video analysis and review
+# HelmetGuard 2 — React video analysis and review
 
-Local university prototype for **Helmet Detection for Motorcycle Riders**, DIU Group 06. The three-panel React dashboard follows the supplied dark teal reference: select a video, inspect detections, and review saved observations.
+**Helmet Detection for Motorcycle Riders**. The three-panel React dashboard follows the supplied dark teal reference: select a video, inspect detections, and review saved observations.
 
-The proposal's local OpenCV + YOLO + SQLite workflow is implemented. The original helmet model has only head/plate classes, so a second included COCO detector supplies person/motorcycle context. Saving a candidate now requires both an explicit no-helmet prediction and an unambiguous geometric association. This is a conservative prototype, not a measured guarantee of rider recognition.
+local OpenCV + YOLO + SQLite workflow is implemented. The original helmet model has only head/plate classes, so a second included COCO detector supplies person/motorcycle context. Saving a candidate now requires both an explicit no-helmet prediction and an unambiguous geometric association. This is a conservative prototype, not a measured guarantee of rider recognition.
 
 ## Start on Windows
 
