@@ -1,0 +1,22 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.backup
+
+# Frontend / Node / Vite
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Runtime database, locks, and generated videos/evidence
+data/
+
+# Training datasets & logs
+datasets/
+runs/
+*.log
