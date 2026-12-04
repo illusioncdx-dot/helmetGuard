@@ -1,0 +1,20 @@
+[
+  {
+    "selector": ".decision-footnote",
+    "foreground": "#9ab4c3",
+    "background": "#10232e",
+    "contrast_ratio": 7.44
+  },
+  {
+    "selector": ".decision-footnote",
+    "foreground": "#9ab4c3",
+    "background": "#0d1e29",
+    "contrast_ratio": 7.85
+  },
+  {
+    "selector": ".page-footer",
+    "foreground": "#9ab4c3",
+    "background": "#081720",
+    "contrast_ratio": 8.4
+  }
+]

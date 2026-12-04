@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> helmetguard-dashboard@2.0.0 test
+> node --test tests/frontend/*.test.cjs
+
+✔ timeout covers a stalled response body, not just headers (24.659957ms)
+✔ parent cancellation reaches the request and preserves AbortError (1.338435ms)
+✔ query encoding keeps zero time, ignores null fields and escapes source (0.644706ms)
+✔ obsolete backend responses cannot overwrite new state; older video history is reachable (1234.532306ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2083.873903
