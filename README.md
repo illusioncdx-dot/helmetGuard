@@ -1,4 +1,4 @@
-# HelmetGuard 2 — React video analysis and review
+# HelmetGuard —video analysis and Human review for possible Non helmet cases
 
 **Helmet Detection for Motorcycle Riders**. The three-panel React dashboard follows the supplied dark teal reference: select a video, inspect detections, and review saved observations.
 
